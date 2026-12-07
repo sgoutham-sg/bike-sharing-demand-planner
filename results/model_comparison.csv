@@ -1,0 +1,14 @@
+model_name,model_category,val_mae,val_rmse,val_wape_pct,val_bias,test_mae,test_rmse,test_wape_pct,test_bias,test_r2,test_daily_mae,test_n_valid,pi_coverage_pct,runtime_s,model_status,selection_decision
+Extra Trees (Tuned),Feature-Based ML,48.566,78.2766,23.012,7.3441,40.638,68.5038,25.2951,16.6599,0.8194,788.2662,670,95.82,46.134,Evaluated (28-day rolling),Evaluated ML Alternative
+XGBoost (Tuned),Feature-Based ML,49.8985,78.8309,23.6434,2.8026,38.7888,63.9093,24.1441,14.1762,0.8428,731.7181,670,94.78,11.322,Evaluated (28-day rolling),SELECTED FINAL MODEL
+Ridge Regression (Tuned),Feature-Based ML,50.8086,80.9523,24.0746,10.2656,45.4757,77.7719,28.3064,17.2227,0.7672,780.9381,670,95.22,1.788,Evaluated (28-day rolling),Evaluated ML Alternative
+Random Forest,Feature-Based ML,51.0278,81.6514,24.1785,8.3418,42.2789,70.5468,26.3166,16.6825,0.8085,795.6356,670,96.42,50.781,Evaluated (28-day rolling),Evaluated ML Alternative
+HistGradientBoosting,Feature-Based ML,51.5946,82.0887,24.447,2.3719,40.2984,66.545,25.0838,13.1019,0.8296,751.0994,670,96.72,49.792,Evaluated (28-day rolling),Evaluated ML Alternative
+Seasonal Moving Average (4w),Baseline,62.1417,105.9515,29.4446,36.3924,67.8146,117.6356,42.2112,42.4984,0.4674,1451.7232,670,90.9,0.3,Evaluated (28-day rolling),Baseline Reference
+SARIMAX (Calendar Exog),Classical Time-Series,66.4963,104.3733,31.5079,-0.2445,51.2714,79.0282,31.9139,8.1748,0.7596,728.9268,670,96.57,50.86,Evaluated (28-day rolling),Evaluated Classical TS
+SARIMA (24h Seasonal),Classical Time-Series,71.7975,119.4184,34.0198,-1.3385,56.2728,92.3736,35.0271,6.1355,0.6716,821.3321,670,95.97,5.319,Evaluated (28-day rolling),Evaluated Classical TS
+Persistence Baseline,Baseline,72.9597,121.2667,34.5705,-1.4552,54.4522,91.2877,33.8938,5.2313,0.6793,800.4643,670,95.97,0.28,Evaluated (28-day rolling),Baseline Reference
+Daily Seasonal Naive,Baseline,72.9597,121.2667,34.5705,-1.4552,54.4522,91.2877,33.8938,5.2313,0.6793,800.4643,670,95.97,2.186,Evaluated (28-day rolling),Baseline Reference
+ETS (Holt-Winters 168h),Classical Time-Series,75.4432,121.6914,35.7472,47.2608,64.0524,107.049,39.8695,43.9231,0.5589,1174.8501,670,94.78,0.566,Evaluated (28-day rolling),Evaluated Classical TS
+Moving Average (7d Same-Hour),Baseline,80.3136,115.7097,38.055,-0.3756,64.3069,97.9475,40.0279,19.9176,0.6308,972.8971,670,95.67,0.336,Evaluated (28-day rolling),Baseline Reference
+Weekly Seasonal Naive,Baseline,80.5254,126.891,38.1553,0.6925,62.8776,110.1835,39.1382,35.4567,0.5327,1329.8571,670,94.03,2.314,Evaluated (28-day rolling),Benchmark Baseline

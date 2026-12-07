@@ -1,0 +1,60 @@
+{
+  "best_xgb": {
+    "params": {
+      "n_estimators": 250,
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 3
+    },
+    "history_days": null,
+    "feature_config": {
+      "lags": [
+        24,
+        48,
+        168
+      ],
+      "include_rolling_summaries": true,
+      "include_cyclical": true,
+      "include_numeric_calendar": true,
+      "include_domain_interactions": true
+    },
+    "val_mae": 49.8985,
+    "val_rmse": 78.8309,
+    "val_wape_pct": 23.6434,
+    "val_bias": 2.8026,
+    "runtime_s": 12.2807
+  },
+  "best_extra_trees": {
+    "params": {
+      "n_estimators": 150,
+      "max_depth": 20,
+      "min_samples_leaf": 2
+    },
+    "history_days": null,
+    "val_mae": 48.566,
+    "val_rmse": 78.2766,
+    "val_wape_pct": 23.012,
+    "val_bias": 7.3441,
+    "runtime_s": 40.7062
+  },
+  "best_ridge": {
+    "params": {
+      "alpha": 50.0
+    },
+    "history_days": null,
+    "val_mae": 50.8086,
+    "val_rmse": 80.9523,
+    "val_wape_pct": 24.0746,
+    "val_bias": 10.2656,
+    "runtime_s": 1.3284
+  },
+  "oracle_non_deployable": {
+    "val_mae": 41.8249,
+    "val_rmse": 68.1372,
+    "val_wape_pct": 19.8179,
+    "val_bias": 1.4006,
+    "runtime_s": 11.0319
+  }
+}

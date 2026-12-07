@@ -1,0 +1,146 @@
+{
+  "selected_model": {
+    "model_name": "XGBoost (Tuned)",
+    "base_model_type": "XGBoost",
+    "category": "Feature-Based ML",
+    "val_mae": 49.8985,
+    "val_rmse": 78.8309,
+    "val_wape_pct": 23.6434,
+    "val_bias": 2.8026,
+    "val_runtime_s": 12.2807,
+    "params": {
+      "n_estimators": 250,
+      "max_depth": 5,
+      "learning_rate": 0.05,
+      "subsample": 0.85,
+      "colsample_bytree": 0.85,
+      "min_child_weight": 3
+    },
+    "history_days": null,
+    "feature_config": {
+      "lags": [
+        24,
+        48,
+        168
+      ],
+      "include_rolling_summaries": true,
+      "include_cyclical": true,
+      "include_numeric_calendar": true,
+      "include_domain_interactions": true
+    },
+    "explainability": "Exact TreeSHAP (fast C++ path-dependent attribution)",
+    "complexity": "Moderate (gradient-boosted shallow trees)",
+    "selection_score": 62.6174
+  },
+  "candidates_evaluated": [
+    {
+      "model_name": "XGBoost (Tuned)",
+      "base_model_type": "XGBoost",
+      "category": "Feature-Based ML",
+      "val_mae": 49.8985,
+      "val_rmse": 78.8309,
+      "val_wape_pct": 23.6434,
+      "val_bias": 2.8026,
+      "val_runtime_s": 12.2807,
+      "params": {
+        "n_estimators": 250,
+        "max_depth": 5,
+        "learning_rate": 0.05,
+        "subsample": 0.85,
+        "colsample_bytree": 0.85,
+        "min_child_weight": 3
+      },
+      "history_days": null,
+      "feature_config": {
+        "lags": [
+          24,
+          48,
+          168
+        ],
+        "include_rolling_summaries": true,
+        "include_cyclical": true,
+        "include_numeric_calendar": true,
+        "include_domain_interactions": true
+      },
+      "explainability": "Exact TreeSHAP (fast C++ path-dependent attribution)",
+      "complexity": "Moderate (gradient-boosted shallow trees)",
+      "selection_score": 62.6174
+    },
+    {
+      "model_name": "Extra Trees (Tuned)",
+      "base_model_type": "Extra Trees",
+      "category": "Feature-Based ML",
+      "val_mae": 48.566,
+      "val_rmse": 78.2766,
+      "val_wape_pct": 23.012,
+      "val_bias": 7.3441,
+      "val_runtime_s": 40.7062,
+      "params": {
+        "n_estimators": 150,
+        "max_depth": 20,
+        "min_samples_leaf": 2
+      },
+      "history_days": null,
+      "feature_config": {
+        "lags": [
+          24,
+          48,
+          168
+        ],
+        "include_rolling_summaries": true,
+        "include_cyclical": true,
+        "include_numeric_calendar": true,
+        "include_domain_interactions": true
+      },
+      "explainability": "TreeSHAP (slower on deep 150-tree ensemble)",
+      "complexity": "Higher (150 deep randomized trees)",
+      "selection_score": 63.0772
+    },
+    {
+      "model_name": "Ridge Regression (Tuned)",
+      "base_model_type": "Ridge Regression",
+      "category": "Feature-Based ML",
+      "val_mae": 50.8086,
+      "val_rmse": 80.9523,
+      "val_wape_pct": 24.0746,
+      "val_bias": 10.2656,
+      "val_runtime_s": 1.3284,
+      "params": {
+        "alpha": 50.0
+      },
+      "history_days": null,
+      "feature_config": {
+        "lags": [
+          24,
+          48,
+          168
+        ],
+        "include_rolling_summaries": true,
+        "include_cyclical": true,
+        "include_numeric_calendar": true,
+        "include_domain_interactions": true
+      },
+      "explainability": "Exact linear coefficient attribution",
+      "complexity": "Low (linear)",
+      "selection_score": 64.0444
+    }
+  ],
+  "weekly_baseline_validation": {
+    "val_mae": 80.5254,
+    "val_rmse": 126.891,
+    "val_wape_pct": 38.1553
+  },
+  "best_classical_ts_validation": {
+    "model_name": "SARIMAX (Calendar Exog)",
+    "val_mae": 66.4963,
+    "val_rmse": 104.3733
+  },
+  "oracle_non_deployable_validation": {
+    "val_mae": 41.8249,
+    "val_rmse": 68.1372,
+    "val_wape_pct": 19.8179,
+    "val_bias": 1.4006,
+    "runtime_s": 11.0319
+  },
+  "selection_rationale": "XGBoost (Tuned) was selected strictly from chronological validation evidence (2012-11-06 to 2012-12-03). It achieved validation MAE=49.90, RMSE=78.83, WAPE=23.64%, and Bias=+2.80 in 12.28s CPU rolling time. This improves hourly MAE by 30.63 bikes (38.0%) over Weekly Seasonal Naive (MAE=80.53) and outperforms the best classical time-series model (SARIMAX (Calendar Exog), MAE=66.50). Among top ML contenders, XGBoost (Tuned) offers Exact TreeSHAP (fast C++ path-dependent attribution) and fast daily rolling retraining well below the 10-minute CPU limit."
+}

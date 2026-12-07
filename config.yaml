@@ -1,0 +1,47 @@
+project:
+  name: "Bike-Share Demand Planner with Explainable Forecasts"
+  random_seed: 42
+
+paths:
+  raw_hour_csv: "data/hour.csv"
+  raw_day_csv: "data/day.csv"
+  raw_readme: "data/Readme.txt"
+  results_dir: "results"
+  models_dir: "models"
+  docs_dir: "docs"
+
+splits:
+  train_start: "2011-01-01"
+  train_end: "2012-11-05"       # Initial training end before 28-day validation
+  val_start: "2012-11-06"         # 28-day chronological validation start
+  val_end: "2012-12-03"           # 28-day chronological validation end
+  test_start: "2012-12-04"        # Held-out 28-day test start
+  test_end: "2012-12-31"          # Held-out 28-day test end
+
+forecasting:
+  horizon_hours: 24
+  test_days: 28
+  val_days: 28
+  expected_test_slots: 672
+  conformal_alpha: 0.10           # 90% nominal coverage intervals
+
+features:
+  excluded_future_weather:
+    - "temp"
+    - "atemp"
+    - "hum"
+    - "windspeed"
+    - "weathersit"
+  excluded_target_leakage:
+    - "casual"
+    - "registered"
+    - "cnt"
+  excluded_identifiers:
+    - "instant"
+    - "dteday"
+    - "timestamp"
+    - "is_observed"
+
+models:
+  history_days_default: 365
+  refit_every_days: 1             # Daily rolling-origin refit/update

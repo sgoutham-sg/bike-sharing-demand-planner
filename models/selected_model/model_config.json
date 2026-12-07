@@ -1,0 +1,33 @@
+{
+  "model_name": "XGBoost (Tuned)",
+  "base_model_type": "XGBoost",
+  "category": "Feature-Based ML",
+  "val_mae": 49.8985,
+  "val_rmse": 78.8309,
+  "val_wape_pct": 23.6434,
+  "val_bias": 2.8026,
+  "val_runtime_s": 12.2807,
+  "params": {
+    "n_estimators": 250,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "min_child_weight": 3
+  },
+  "history_days": null,
+  "feature_config": {
+    "lags": [
+      24,
+      48,
+      168
+    ],
+    "include_rolling_summaries": true,
+    "include_cyclical": true,
+    "include_numeric_calendar": true,
+    "include_domain_interactions": true
+  },
+  "explainability": "Exact TreeSHAP (fast C++ path-dependent attribution)",
+  "complexity": "Moderate (gradient-boosted shallow trees)",
+  "selection_score": 62.6174
+}

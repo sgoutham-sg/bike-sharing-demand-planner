@@ -1,0 +1,1147 @@
+{
+  "selected_model": "XGBoost (Tuned)",
+  "models": {
+    "Persistence Baseline": {
+      "category": "Baseline",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 72.9597,
+          "rmse": 121.2667,
+          "wape_pct": 34.5705,
+          "bias": -1.4552,
+          "r2": 0.5499,
+          "smape_pct": 44.9177,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 854.6071,
+          "rmse": 1134.0567,
+          "wape_pct": 16.9228,
+          "bias": -34.8214,
+          "r2": 0.0287,
+          "smape_pct": 19.3654,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 54.4522,
+          "rmse": 91.2877,
+          "wape_pct": 33.8938,
+          "bias": 5.2313,
+          "r2": 0.6793,
+          "smape_pct": 49.2339,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 800.4643,
+          "rmse": 1011.4402,
+          "wape_pct": 20.8224,
+          "bias": 125.1786,
+          "r2": 0.6819,
+          "smape_pct": 29.3249,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.97,
+          "mean_interval_width": 338.25
+        }
+      },
+      "val_runtime_s": 0.223,
+      "test_runtime_s": 0.28
+    },
+    "Daily Seasonal Naive": {
+      "category": "Baseline",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 72.9597,
+          "rmse": 121.2667,
+          "wape_pct": 34.5705,
+          "bias": -1.4552,
+          "r2": 0.5499,
+          "smape_pct": 44.9177,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 854.6071,
+          "rmse": 1134.0567,
+          "wape_pct": 16.9228,
+          "bias": -34.8214,
+          "r2": 0.0287,
+          "smape_pct": 19.3654,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 54.4522,
+          "rmse": 91.2877,
+          "wape_pct": 33.8938,
+          "bias": 5.2313,
+          "r2": 0.6793,
+          "smape_pct": 49.2339,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 800.4643,
+          "rmse": 1011.4402,
+          "wape_pct": 20.8224,
+          "bias": 125.1786,
+          "r2": 0.6819,
+          "smape_pct": 29.3249,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.97,
+          "mean_interval_width": 338.25
+        }
+      },
+      "val_runtime_s": 2.271,
+      "test_runtime_s": 2.186
+    },
+    "Weekly Seasonal Naive": {
+      "category": "Baseline",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 80.5254,
+          "rmse": 126.891,
+          "wape_pct": 38.1553,
+          "bias": 0.6925,
+          "r2": 0.5072,
+          "smape_pct": 47.2208,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1395.8571,
+          "rmse": 1685.0529,
+          "wape_pct": 27.6405,
+          "bias": 16.5714,
+          "r2": -1.1444,
+          "smape_pct": 30.9182,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 62.8776,
+          "rmse": 110.1835,
+          "wape_pct": 39.1382,
+          "bias": 35.4567,
+          "r2": 0.5327,
+          "smape_pct": 46.5092,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1329.8571,
+          "rmse": 1885.3954,
+          "wape_pct": 34.5934,
+          "bias": 848.4286,
+          "r2": -0.1054,
+          "smape_pct": 39.3227,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 94.03,
+          "mean_interval_width": 337.07
+        }
+      },
+      "val_runtime_s": 2.295,
+      "test_runtime_s": 2.314
+    },
+    "Moving Average (7d Same-Hour)": {
+      "category": "Baseline",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 80.3136,
+          "rmse": 115.7097,
+          "wape_pct": 38.055,
+          "bias": -0.3756,
+          "r2": 0.5902,
+          "smape_pct": 48.0885,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 926.3937,
+          "rmse": 1197.1567,
+          "wape_pct": 18.3443,
+          "bias": -8.9872,
+          "r2": -0.0824,
+          "smape_pct": 20.3894,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 64.3069,
+          "rmse": 97.9475,
+          "wape_pct": 40.0279,
+          "bias": 19.9176,
+          "r2": 0.6308,
+          "smape_pct": 52.6803,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 972.8971,
+          "rmse": 1319.6759,
+          "wape_pct": 25.3079,
+          "bias": 476.5995,
+          "r2": 0.4584,
+          "smape_pct": 33.2767,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.67,
+          "mean_interval_width": 314.89
+        }
+      },
+      "val_runtime_s": 0.317,
+      "test_runtime_s": 0.336
+    },
+    "Seasonal Moving Average (4w)": {
+      "category": "Baseline",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 62.1417,
+          "rmse": 105.9515,
+          "wape_pct": 29.4446,
+          "bias": 36.3924,
+          "r2": 0.6564,
+          "smape_pct": 34.8047,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1134.6815,
+          "rmse": 1519.1644,
+          "wape_pct": 22.4688,
+          "bias": 870.8185,
+          "r2": -0.743,
+          "smape_pct": 22.5452,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 67.8146,
+          "rmse": 117.6356,
+          "wape_pct": 42.2112,
+          "bias": 42.4984,
+          "r2": 0.4674,
+          "smape_pct": 47.1147,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1451.7232,
+          "rmse": 1992.8416,
+          "wape_pct": 37.7635,
+          "bias": 1016.9256,
+          "r2": -0.235,
+          "smape_pct": 41.9559,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 90.9,
+          "mean_interval_width": 296.31
+        }
+      },
+      "val_runtime_s": 0.286,
+      "test_runtime_s": 0.3
+    },
+    "XGBoost (Tuned)": {
+      "category": "Feature-Based ML",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 49.8985,
+          "rmse": 78.8309,
+          "wape_pct": 23.6434,
+          "bias": 2.8026,
+          "r2": 0.8098,
+          "smape_pct": 33.1205,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 796.6941,
+          "rmse": 1044.4399,
+          "wape_pct": 15.776,
+          "bias": 67.0624,
+          "r2": 0.1761,
+          "smape_pct": 17.581,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 38.7888,
+          "rmse": 63.9093,
+          "wape_pct": 24.1441,
+          "bias": 14.1762,
+          "r2": 0.8428,
+          "smape_pct": 41.6775,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 731.7181,
+          "rmse": 982.0599,
+          "wape_pct": 19.0341,
+          "bias": 339.2165,
+          "r2": 0.7001,
+          "smape_pct": 26.9101,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 94.78,
+          "mean_interval_width": 221.14
+        }
+      },
+      "val_runtime_s": 10.954,
+      "test_runtime_s": 11.322
+    },
+    "Extra Trees (Tuned)": {
+      "category": "Feature-Based ML",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 48.566,
+          "rmse": 78.2766,
+          "wape_pct": 23.012,
+          "bias": 7.3441,
+          "r2": 0.8125,
+          "smape_pct": 30.9209,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 790.1497,
+          "rmse": 1033.8689,
+          "wape_pct": 15.6464,
+          "bias": 175.7348,
+          "r2": 0.1927,
+          "smape_pct": 17.3247,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 40.638,
+          "rmse": 68.5038,
+          "wape_pct": 25.2951,
+          "bias": 16.6599,
+          "r2": 0.8194,
+          "smape_pct": 36.3808,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 788.2662,
+          "rmse": 1063.4404,
+          "wape_pct": 20.5051,
+          "bias": 398.647,
+          "r2": 0.6483,
+          "smape_pct": 28.6557,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.82,
+          "mean_interval_width": 228.59
+        }
+      },
+      "val_runtime_s": 41.72,
+      "test_runtime_s": 46.134
+    },
+    "Ridge Regression (Tuned)": {
+      "category": "Feature-Based ML",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 50.8086,
+          "rmse": 80.9523,
+          "wape_pct": 24.0746,
+          "bias": 10.2656,
+          "r2": 0.7994,
+          "smape_pct": 40.455,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 773.7428,
+          "rmse": 1048.7654,
+          "wape_pct": 15.3215,
+          "bias": 245.6418,
+          "r2": 0.1693,
+          "smape_pct": 17.0559,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 45.4757,
+          "rmse": 77.7719,
+          "wape_pct": 28.3064,
+          "bias": 17.2227,
+          "r2": 0.7672,
+          "smape_pct": 56.2482,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 780.9381,
+          "rmse": 1126.0517,
+          "wape_pct": 20.3144,
+          "bias": 412.1141,
+          "r2": 0.6057,
+          "smape_pct": 28.1225,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.22,
+          "mean_interval_width": 241.69
+        }
+      },
+      "val_runtime_s": 2.537,
+      "test_runtime_s": 1.788
+    },
+    "Random Forest": {
+      "category": "Feature-Based ML",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 51.0278,
+          "rmse": 81.6514,
+          "wape_pct": 24.1785,
+          "bias": 8.3418,
+          "r2": 0.796,
+          "smape_pct": 32.3291,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 790.2648,
+          "rmse": 1081.7233,
+          "wape_pct": 15.6487,
+          "bias": 199.6063,
+          "r2": 0.1163,
+          "smape_pct": 17.2463,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 42.2789,
+          "rmse": 70.5468,
+          "wape_pct": 26.3166,
+          "bias": 16.6825,
+          "r2": 0.8085,
+          "smape_pct": 37.5671,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 795.6356,
+          "rmse": 1080.9907,
+          "wape_pct": 20.6968,
+          "bias": 399.1892,
+          "r2": 0.6366,
+          "smape_pct": 29.096,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 96.42,
+          "mean_interval_width": 248.2
+        }
+      },
+      "val_runtime_s": 47.145,
+      "test_runtime_s": 50.781
+    },
+    "HistGradientBoosting": {
+      "category": "Feature-Based ML",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 51.5946,
+          "rmse": 82.0887,
+          "wape_pct": 24.447,
+          "bias": 2.3719,
+          "r2": 0.7938,
+          "smape_pct": 34.7205,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 792.5196,
+          "rmse": 1058.2566,
+          "wape_pct": 15.6933,
+          "bias": 56.7573,
+          "r2": 0.1542,
+          "smape_pct": 17.2356,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 40.2984,
+          "rmse": 66.545,
+          "wape_pct": 25.0838,
+          "bias": 13.1019,
+          "r2": 0.8296,
+          "smape_pct": 43.1281,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 751.0994,
+          "rmse": 1005.5654,
+          "wape_pct": 19.5383,
+          "bias": 313.5108,
+          "r2": 0.6856,
+          "smape_pct": 28.4174,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 96.72,
+          "mean_interval_width": 239.84
+        }
+      },
+      "val_runtime_s": 74.271,
+      "test_runtime_s": 49.792
+    },
+    "ETS (Holt-Winters 168h)": {
+      "category": "Classical Time-Series",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 75.4432,
+          "rmse": 121.6914,
+          "wape_pct": 35.7472,
+          "bias": 47.2608,
+          "r2": 0.5468,
+          "smape_pct": 60.0234,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1311.3682,
+          "rmse": 1744.762,
+          "wape_pct": 25.9675,
+          "bias": 1130.8839,
+          "r2": -1.2991,
+          "smape_pct": 24.2269,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 64.0524,
+          "rmse": 107.049,
+          "wape_pct": 39.8695,
+          "bias": 43.9231,
+          "r2": 0.5589,
+          "smape_pct": 67.3379,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 1174.8501,
+          "rmse": 1556.9971,
+          "wape_pct": 30.5612,
+          "bias": 1051.018,
+          "r2": 0.2461,
+          "smape_pct": 37.1484,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 94.78,
+          "mean_interval_width": 336.6
+        }
+      },
+      "val_runtime_s": 0.589,
+      "test_runtime_s": 0.566
+    },
+    "SARIMA (24h Seasonal)": {
+      "category": "Classical Time-Series",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 71.7975,
+          "rmse": 119.4184,
+          "wape_pct": 34.0198,
+          "bias": -1.3385,
+          "r2": 0.5635,
+          "smape_pct": 46.2713,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 815.9868,
+          "rmse": 1082.9348,
+          "wape_pct": 16.158,
+          "bias": -32.0281,
+          "r2": 0.1143,
+          "smape_pct": 18.192,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 56.2728,
+          "rmse": 92.3736,
+          "wape_pct": 35.0271,
+          "bias": 6.1355,
+          "r2": 0.6716,
+          "smape_pct": 51.8179,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 821.3321,
+          "rmse": 1016.6583,
+          "wape_pct": 21.3652,
+          "bias": 146.8127,
+          "r2": 0.6786,
+          "smape_pct": 29.431,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 95.97,
+          "mean_interval_width": 326.53
+        }
+      },
+      "val_runtime_s": 5.317,
+      "test_runtime_s": 5.319
+    },
+    "SARIMAX (Calendar Exog)": {
+      "category": "Classical Time-Series",
+      "validation": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 66.4963,
+          "rmse": 104.3733,
+          "wape_pct": 31.5079,
+          "bias": -0.2445,
+          "r2": 0.6666,
+          "smape_pct": 47.046,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 828.9058,
+          "rmse": 1150.5316,
+          "wape_pct": 16.4139,
+          "bias": -5.8506,
+          "r2": 0.0003,
+          "smape_pct": 18.2164,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-11-08",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-11-29",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {}
+      },
+      "test": {
+        "hourly": {
+          "n_valid": 670,
+          "mae": 51.2714,
+          "rmse": 79.0282,
+          "wape_pct": 31.9139,
+          "bias": 8.1748,
+          "r2": 0.7596,
+          "smape_pct": 52.6759,
+          "n_total_slots": 672,
+          "n_missing_slots": 2
+        },
+        "daily": {
+          "n_valid": 28,
+          "mae": 728.9268,
+          "rmse": 923.1883,
+          "wape_pct": 18.9615,
+          "bias": 195.6116,
+          "r2": 0.735,
+          "smape_pct": 27.2814,
+          "n_days_total": 28,
+          "n_days_complete_24h": 26,
+          "incomplete_dates": [
+            {
+              "date": "2012-12-24",
+              "observed_hours": 23,
+              "missing_hours": 1
+            },
+            {
+              "date": "2012-12-25",
+              "observed_hours": 23,
+              "missing_hours": 1
+            }
+          ]
+        },
+        "prediction_intervals": {
+          "n_pi_evaluated": 670,
+          "empirical_coverage_pct": 96.57,
+          "mean_interval_width": 291.97
+        }
+      },
+      "val_runtime_s": 41.127,
+      "test_runtime_s": 50.86
+    }
+  },
+  "oracle_non_deployable_test": {
+    "hourly": {
+      "n_valid": 670,
+      "mae": 32.0127,
+      "rmse": 51.8417,
+      "wape_pct": 19.9263,
+      "bias": 6.8181,
+      "r2": 0.8966,
+      "smape_pct": 39.8936,
+      "n_total_slots": 672,
+      "n_missing_slots": 2
+    },
+    "daily": {
+      "n_valid": 28,
+      "mae": 456.9815,
+      "rmse": 644.5294,
+      "wape_pct": 11.8874,
+      "bias": 163.1485,
+      "r2": 0.8708,
+      "smape_pct": 17.2983,
+      "n_days_total": 28,
+      "n_days_complete_24h": 26,
+      "incomplete_dates": [
+        {
+          "date": "2012-12-24",
+          "observed_hours": 23,
+          "missing_hours": 1
+        },
+        {
+          "date": "2012-12-25",
+          "observed_hours": 23,
+          "missing_hours": 1
+        }
+      ]
+    },
+    "prediction_intervals": {}
+  },
+  "runtime_summary": {
+    "data_load_s": 0.069,
+    "total_test_pipeline_s": 506.654,
+    "explanation_validation_s": 1.006,
+    "selected_model_test_runtime_s": 11.322,
+    "cpu_limit_s": 600.0,
+    "within_cpu_limit": true
+  },
+  "shap_reconstruction_checks": [
+    {
+      "model_type": "XGBoost",
+      "method": "TreeSHAP Additive Feature Attribution",
+      "n_hourly_predictions_checked": 72,
+      "max_reconstruction_error": 0.00035927,
+      "mean_reconstruction_error": 5.19e-05,
+      "passed": true
+    },
+    {
+      "model_type": "Ridge Regression",
+      "method": "Linear Coefficient Attribution (standardized relative to training mean)",
+      "n_hourly_predictions_checked": 24,
+      "max_reconstruction_error": 0.0,
+      "mean_reconstruction_error": 0.0,
+      "passed": true
+    }
+  ]
+}

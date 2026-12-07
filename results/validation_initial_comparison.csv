@@ -1,0 +1,14 @@
+model_name,model_category,val_mae,val_rmse,val_wape_pct,val_bias,val_r2,val_daily_mae,val_n_valid,val_runtime_s
+Extra Trees,Feature-Based ML,49.2452,80.3751,23.3339,10.619,0.8023,812.3924,670,17.63
+XGBoost,Feature-Based ML,51.0108,81.4405,24.1704,1.546,0.797,835.2822,670,7.772
+Random Forest,Feature-Based ML,51.0278,81.6514,24.1785,8.3418,0.796,790.2648,670,48.755
+HistGradientBoosting,Feature-Based ML,51.5946,82.0887,24.447,2.3719,0.7938,792.5196,670,10.808
+Ridge Regression,Feature-Based ML,52.3284,81.8174,24.7948,1.0497,0.7951,844.8366,670,0.8
+Seasonal Moving Average (4w),Baseline,62.1417,105.9515,29.4446,36.3924,0.6564,1134.6815,670,0.274
+SARIMAX (Calendar Exog),Classical Time-Series,66.4963,104.3733,31.5079,-0.2445,0.6666,828.9058,670,39.019
+SARIMA (24h Seasonal),Classical Time-Series,71.7975,119.4184,34.0198,-1.3385,0.5635,815.9868,670,4.78
+Persistence Baseline,Baseline,72.9597,121.2667,34.5705,-1.4552,0.5499,854.6071,670,0.233
+Daily Seasonal Naive,Baseline,72.9597,121.2667,34.5705,-1.4552,0.5499,854.6071,670,2.058
+ETS (Holt-Winters 168h),Classical Time-Series,75.4432,121.6914,35.7472,47.2608,0.5468,1311.3682,670,0.596
+Moving Average (7d Same-Hour),Baseline,80.3136,115.7097,38.055,-0.3756,0.5902,926.3937,670,0.308
+Weekly Seasonal Naive,Baseline,80.5254,126.891,38.1553,0.6925,0.5072,1395.8571,670,1.817

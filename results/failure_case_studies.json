@@ -1,0 +1,38 @@
+[
+  {
+    "date": "2012-12-24",
+    "day_type": "Working Day",
+    "hourly_mae": 103.92,
+    "signed_daily_error": 2256.0,
+    "direction": "Overpredicted",
+    "hours_outside_pi": 6,
+    "what_model_knew_at_origin": "Calendar type=Working Day, forecast-time status=Caution. Pre-origin demand on 2012-12-23 was sharply lower than the prior 28-day norm (z = -2.80).",
+    "what_actually_happened": "Observed 920 rentals vs 3,176 predicted (overpredicted by 2,256 rentals; 6h outside PI).",
+    "post_event_retrospective_context": "Post-event weather log shows dominant '3: Light Rain / Snow', mean temperature 9.5\u00b0C, and 9h with precipitation/snow (weathersit>=3).",
+    "what_remains_unknown": "Local non-weather events (e.g., transit disruptions, road closures, unscheduled school/office closures) are not recorded in the UCI dataset and cannot be confirmed from weather logs alone."
+  },
+  {
+    "date": "2012-12-22",
+    "day_type": "Weekend",
+    "hourly_mae": 97.14,
+    "signed_daily_error": 2331.5,
+    "direction": "Overpredicted",
+    "hours_outside_pi": 4,
+    "what_model_knew_at_origin": "Calendar type=Weekend, forecast-time status=Normal. No calendar/pre-origin anomaly flagged.",
+    "what_actually_happened": "Observed 1,749 rentals vs 4,080 predicted (overpredicted by 2,332 rentals; 4h outside PI).",
+    "post_event_retrospective_context": "Post-event weather log shows dominant '1: Clear / Partly Cloudy', mean temperature 10.9\u00b0C, and 0h with precipitation/snow (weathersit>=3).",
+    "what_remains_unknown": "Local non-weather events (e.g., transit disruptions, road closures, unscheduled school/office closures) are not recorded in the UCI dataset and cannot be confirmed from weather logs alone."
+  },
+  {
+    "date": "2012-12-26",
+    "day_type": "Working Day",
+    "hourly_mae": 73.41,
+    "signed_daily_error": 1743.5,
+    "direction": "Overpredicted",
+    "hours_outside_pi": 1,
+    "what_model_knew_at_origin": "Calendar type=Working Day, forecast-time status=Caution. Pre-origin demand on 2012-12-25 was sharply lower than the prior 28-day norm (z = -2.66). Historical lag reference has missing slots (yesterday missing: 1h, one week ago missing: 0h).",
+    "what_actually_happened": "Observed 441 rentals vs 2,184 predicted (overpredicted by 1,744 rentals; 1h outside PI).",
+    "post_event_retrospective_context": "Post-event weather log shows dominant '3: Light Rain / Snow', mean temperature 10.0\u00b0C, and 16h with precipitation/snow (weathersit>=3).",
+    "what_remains_unknown": "Local non-weather events (e.g., transit disruptions, road closures, unscheduled school/office closures) are not recorded in the UCI dataset and cannot be confirmed from weather logs alone."
+  }
+]

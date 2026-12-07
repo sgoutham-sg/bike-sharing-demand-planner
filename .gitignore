@@ -1,0 +1,11 @@
+﻿__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+
+**/estimators_extra_trees_tuned.joblib
+**/estimators_random_forest.joblib

@@ -1,0 +1,11 @@
+n_valid,mae,rmse,wape_pct,bias,r2,smape_pct,segment_group,segment_value,pct_outside_pi
+23,32.7325,42.0255,74.3186,31.2347,-0.0916,79.0562,Day Type (Known at Forecast Time),Holiday,0.0
+192,46.0597,70.7602,36.3689,20.8131,0.6841,46.8353,Day Type (Known at Forecast Time),Weekend,4.7
+455,36.0267,61.7436,19.9151,10.5133,0.8725,37.6115,Day Type (Known at Forecast Time),Working Day,5.7
+262,52.3392,82.0921,66.5415,31.9085,-0.099,71.6827,Calendar Season Segment,1: Spring/Early Winter (Dec 21-Mar 20),7.6
+408,30.0873,48.7818,14.1049,2.7893,0.9248,22.4094,Calendar Season Segment,4: Late Fall/Winter (Sep 23-Dec 20),3.7
+166,44.9985,77.1786,51.9491,23.748,0.4987,72.593,Forecast-Time Reliability Status,Caution,5.4
+504,36.7435,58.8879,19.8571,11.0236,0.8771,31.495,Forecast-Time Reliability Status,Normal,5.2
+305,33.5721,54.5963,18.6132,6.0948,0.8972,34.0468,Post-Event Weather Category (Retrospective Only),1: Clear / Partly Cloudy,3.3
+296,33.6569,54.6457,20.9062,6.9973,0.8801,38.4587,Post-Event Weather Category (Retrospective Only),2: Mist / Cloudy,4.4
+69,83.8631,116.9367,116.336,80.6949,-0.7757,89.2154,Post-Event Weather Category (Retrospective Only),3: Light Rain / Snow,17.4

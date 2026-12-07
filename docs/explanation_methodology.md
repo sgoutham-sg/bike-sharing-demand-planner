@@ -1,0 +1,26 @@
+# Explainability Methodology and Limitations
+
+## 1. Objective and Core Principle
+Operations staff rely on hourly forecasts to schedule fleet readiness ahead of demand peaks, so explanations must faithfully reflect how the selected model produced its numbers rather than relying on generic or hardcoded templates. In this system, changing the model selector updates the predictions, top-three peak hours, error metrics, and underlying mathematical explanations simultaneously.
+
+## 2. Model-Specific Explanation Methods
+- **Tree-Based Feature Models (XGBoost, Extra Trees, Random Forest, HistGradientBoosting):** Explanations use exact `TreeSHAP` (`shap.TreeExplainer`) computed on the origin-specific model trained prior to each forecast date. For every hour $h \in \{0,\dots,23\}$, the model's raw prediction decomposes additively as $\hat{y}_h = \phi_0 + \sum_{j=1}^p \phi_{h,j}$, where $\phi_0$ is the training expectation and $\phi_{h,j}$ is feature $j$'s Shapley attribution.
+- **Ridge Regression:** Because inputs are standardized using training-fold statistics $(\mu_j, \sigma_j)$, each feature's exact linear contribution at hour $h$ is $\beta_j (x_{h,j} - \mu_j)/\sigma_j$, summing with the model intercept to the exact raw prediction.
+- **Simple Baselines (Weekly Seasonal Naive, Daily Seasonal Naive, Persistence, Moving Averages):** Explanations report the exact mathematical lookup or arithmetic average and show the actual historical reference timestamp(s) and rental count(s) used (including documented fallbacks when a historical slot was missing).
+- **Classical Time-Series Models (ETS, SARIMA, SARIMAX):** Explanations decompose the 24-hour trajectory into smoothed level, damped trend, 168-hour/24-hour seasonal components, and known-in-advance calendar exogenous adjustments (`workingday`, `holiday`, rush-hour structure).
+
+## 3. Day-Level and Peak-Hour Explanations
+- **Day-Level Explanations:** Daily predicted totals sum all 24 hourly predictions and compare against a historical comparable-day reference (the trailing 60-day average of days sharing the target date's working-day status). For ML models, the 24 hourly SHAP or linear contributions are summed per feature and grouped into plain-language operational concepts (e.g., *Time-of-day demand curve*, *Last week's same-hour demand*, *Recent comparable-day hourly profile*, *Public holiday effect*), hiding technical column names like `lag_168h` or `hr_sin`.
+- **Peak-Hour Explanations:** The top three peak hours are ranked strictly from the currently selected model's 24 predicted values. For each peak hour, the system presents the predicted count, the comparable historical hour average, the 90% conformal interval, and the top positive/negative feature attributions translated into plain operator language.
+
+## 4. Uncertainty and Unusual-Day Detection
+To avoid arbitrary confidence scores, uncertainty is communicated through three forecast-time mechanisms:
+1. **Conformal Prediction Intervals:** Absolute residuals from the chronological 28-day validation window (2012-11-06 to 2012-12-03) are calibrated using finite-sample split-conformal quantiles stratified by `(workingday, hour_band)` (night, morning peak, midday, evening peak, late evening). These intervals assume approximate distributional stationarity across adjacent winter months and are not guaranteed confidence bounds under sudden weather shocks.
+2. **Forecast-Time Rarity Signals:** Using strictly pre-origin data, the detector flags *Caution* if the target date is a public holiday (limited historical examples), if pre-origin daily demand shifted sharply ($|z| \ge 1.75$ relative to the prior 28 days), or if key lag references (`t - 24h`, `t - 168h`) had missing observations.
+3. **Weather Limitation Disclosure:** Because future observed weather is excluded at prediction time, every forecast explicitly reminds operators that unexpected rain, snow, or temperature swings are not reflected in the estimate.
+
+## 5. Explanation Validation (Reconstruction & Counterfactuals)
+Every tree/linear explanation undergoes two automated checks: (a) **Additive Reconstruction**, verifying $\max_h |\phi_0 + \sum_j \phi_{h,j} - \hat{y}^{\text{raw}}_h| < 10^{-3}$; and (b) **Counterfactual Perturbation**, modifying a cited forecast-time input (e.g., `lag_168h`, `lag_24h`, or `workingday`) while holding other inputs fixed and verifying directional consistency of the model's prediction. For baselines, modifying `cnt(t - 168h)` by $+100$ is verified to shift Weekly Seasonal Naive by exactly $+100.0$.
+
+## 6. Attribution vs. Causation & Key Limitations
+SHAP and linear contributions quantify **statistical feature attribution** within a predictive model—they show which historical and calendar signals the model associated with higher or lower rentals, **not** causal effects (e.g., changing a lag feature does not physically cause riders to appear, and a single counterfactual step across a tree threshold need not equal the averaged Shapley value). Additionally, because the UCI dataset reports city-wide aggregate rentals without station IDs or origin-destination flows, explanations and operational recommendations apply strictly at the system-wide planning level rather than individual docking stations.

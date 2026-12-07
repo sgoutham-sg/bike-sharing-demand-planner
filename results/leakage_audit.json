@@ -1,0 +1,108 @@
+{
+  "all_passed": true,
+  "n_passed": 8,
+  "n_total": 8,
+  "splits": {
+    "train_start": "2011-01-01",
+    "train_end": "2012-11-05",
+    "val_start": "2012-11-06",
+    "val_end": "2012-12-03",
+    "test_start": "2012-12-04",
+    "test_end": "2012-12-31"
+  },
+  "allowed_features": [
+    "hr",
+    "weekday",
+    "mnth",
+    "season",
+    "yr",
+    "holiday",
+    "workingday",
+    "is_weekend",
+    "hr_sin",
+    "hr_cos",
+    "weekday_sin",
+    "weekday_cos",
+    "mnth_sin",
+    "mnth_cos",
+    "is_rush_hour",
+    "is_morning_rush",
+    "is_evening_rush",
+    "is_weekend_midday",
+    "workingday_x_hr",
+    "lag_24h",
+    "lag_48h",
+    "lag_168h",
+    "lag_336h",
+    "rolling_mean_7d_same_hour",
+    "rolling_std_7d_same_hour",
+    "rolling_mean_28d_same_hour",
+    "rolling_mean_24h_prev_day",
+    "rolling_mean_7d_overall",
+    "trend_7d_vs_28d_same_hour",
+    "same_hour_same_workingday_mean_28d"
+  ],
+  "excluded_future_weather": [
+    "temp",
+    "atemp",
+    "hum",
+    "windspeed",
+    "weathersit"
+  ],
+  "excluded_target_leakage": [
+    "casual",
+    "registered",
+    "cnt"
+  ],
+  "preprocessing_isolation": "Imputers and scalers are wrapped inside sklearn Pipelines fit exclusively on pre-origin training slices.",
+  "checks": [
+    {
+      "check_id": "chronological_split_order",
+      "description": "Train, validation, and held-out test periods are strictly chronological with zero overlap.",
+      "passed": true,
+      "details": "Train <= 2012-11-05, Val 2012-11-06..2012-12-03, Test 2012-12-04..2012-12-31"
+    },
+    {
+      "check_id": "target_leakage_excluded",
+      "description": "Target decomposition columns (casual, registered) and target (cnt) are excluded from model inputs.",
+      "passed": true,
+      "details": "Excluded: ['casual', 'registered', 'cnt']"
+    },
+    {
+      "check_id": "future_weather_excluded",
+      "description": "Actual future weather observations (temp, atemp, hum, windspeed, weathersit) are excluded from deployment features.",
+      "passed": true,
+      "details": "Excluded: ['temp', 'atemp', 'hum', 'windspeed', 'weathersit']"
+    },
+    {
+      "check_id": "identifiers_excluded",
+      "description": "Record identifiers (instant, dteday, timestamp, is_observed) are excluded from feature columns.",
+      "passed": true,
+      "details": "All identifiers excluded."
+    },
+    {
+      "check_id": "forecast_origin_invariance",
+      "description": "Corrupting target values on and after forecast date D produces zero change in any feature for date D.",
+      "passed": true,
+      "details": "Max absolute feature delta after target-day perturbation: 0.000000e+00"
+    },
+    {
+      "check_id": "vectorized_equals_origin_features",
+      "description": "Vectorized training feature matrix matches origin-by-origin construction identically across all 28 test dates.",
+      "passed": true,
+      "details": "Max numerical difference across 672 test slots: 0.000000e+00"
+    },
+    {
+      "check_id": "lag_multiples_of_24h",
+      "description": "All lag features are >= 24h and multiples of 24h so hour 23 never accesses hour 0 of the same forecast day.",
+      "passed": true,
+      "details": "Configured lags (hours): [24, 48, 168]"
+    },
+    {
+      "check_id": "missing_timestamps_not_zero_filled",
+      "description": "Missing test observations (2012-12-24 04:00, 2012-12-25 03:00) remain NaN and are not zero-filled.",
+      "passed": true,
+      "details": "Unobserved test slots preserved as NaN: 2"
+    }
+  ]
+}
