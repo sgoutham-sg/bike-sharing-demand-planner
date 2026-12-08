@@ -65,7 +65,7 @@ RAP-bikeSharingDemandPlanner/
 │   ├── day.csv                     # 731 daily aggregate records
 │   └── Readme.txt                  # Original UCI dataset documentation
 ├── docs/
-│   ├── demo_video_script.md        # 3–5 minute walkthrough script
+│   ├── Bike_Share_Demand_Planner_Project_Writeup.pdf
 │   ├── explanation_methodology.md  # ~1-page explainability & uncertainty write-up
 │   ├── leakage_prevention.md       # Leakage control specification
 │   └── model_selection.md          # Validation-only model selection rationale
